@@ -1,4 +1,4 @@
-# Default Behavior
+# Default Behavior and User Settings Saving
 
 Video-enhancement shaders and frame interpolation are **disabled by default** when mpv starts. They are enabled only when selected by the user.
 
@@ -31,6 +31,8 @@ Default mpv startup:
 
 The configuration is in `script-opts/celebi.conf`. To save additional `mpv.conf` options, edit `celebi.conf` manually. Saved user settings are stored in `portable_config/celebi.txt`. To restore the defaults, delete `celebi.txt` and restart the player.
 
+- Note: Only [mpv configuration options](https://mpv.io/manual/master) are supported for automatic saving.
+
 ```conf
 # ====== Loaded from user settings on the next startup ======
 # ====== Names of options saved automatically ======
@@ -58,6 +60,12 @@ osd-font-size=yes
 osd-align-x=yes
 # OSD level
 osd-level=yes
+# sub pos
+sub-pos=yes
+# secondary-sub-pos
+secondary-sub-pos=yes
+# sub-scale
+sub-scale=yes
 ```
 
 ## mpv built-in state saving (per video)

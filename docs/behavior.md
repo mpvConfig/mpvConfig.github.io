@@ -1,4 +1,4 @@
-# 默认行为
+# 默认行为与用户设置保存
 
 mpv 启动时默认不启用视频增强滤镜、插帧，只有用户自主选择时才启用
 
@@ -31,9 +31,12 @@ mpv启动时默认：
 
 配置文件在`script-opts/celebi.conf`下，如需增加保存其他的`mpv.conf`配置设置项，请手动修改`celebi.conf`，保存的用户设置数据在`portable_config/celebi.txt` 要恢复默认状态，删除`celebi.txt`文件重启播放器即可
 
+- 注：仅支持保存 [mpv 配置设置选项](https://mpv.io/manual/master)
+
 ```conf
+# ======用户设置自动保存的配置属性======
 # ======下次启动会根据用户设置加载======
-# ======以下参数会自动保存的设置名称======
+
 # 音量
 volume=yes
 # 视频帧同步模式
@@ -58,6 +61,12 @@ osd-font-size=yes
 osd-align-x=yes
 # osd 界面等级
 osd-level=yes
+# 字幕位置
+sub-pos=yes
+# 次字幕位置
+secondary-sub-pos=yes
+# 字幕缩放
+sub-scale=yes
 ```
 
 ## mpv 内置保存状态（单视频）
