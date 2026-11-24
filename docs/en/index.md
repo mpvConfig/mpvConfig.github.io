@@ -26,7 +26,7 @@ features:
   - title: 📺 Video & Audio
     details: Support 360°VR, Automatic Intro & Outro Skipping, Visually adjust EQ, audio channels, colors, decoding methods, and automatic HDR.
   - title: 📰 Subtitles & Danmaku
-    details: Includes online Chinese subtitle search, danmaku loading, and timeline thumbnail previews.
+    details: Includes online subtitle search, danmaku loading, and timeline thumbnail previews.
   - title: 🍭 Native & Cross-platform
-    details: Configuration is kept separate from the player, so mpv and the configuration can be updated independently.
+    details: Configuration is kept separate from the player, so mpv and the configuration can be updated independently. Supports fully customizable interface.
 ---
