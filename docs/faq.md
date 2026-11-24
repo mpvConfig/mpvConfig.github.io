@@ -13,7 +13,7 @@
 - **mpv 配置文件在什么地方（目录路径）？**
   ⇣ ⇣
 
-  Windows：`mpv/portable_config/`
+  Windows：`~/portable_config/`
 
   macOS、Linux 、Windows 全局配置文件夹路径：
 
@@ -22,6 +22,16 @@
   Linux:   ~/.config/mpv/
   Windows: C:/Users/%username%/AppData/Roaming/mpv/
   ```
+
+- 怎么知道 HDR 视频是否开启了 HDR？
+  1. windows 系统设置，显示器设置里边，HDR 设置为开启状态
+  2. 打开视频，按 `i` 键，查看视频信息，若有 `HDR` 字样，则说明是 HDR 视频， 若没有 `HDR` 字样，则说明是 SDR 视频
+  3. 如图所示划红线框区域：  
+     Video: 带有 `HDR` 字样，Transfer: pq，色彩空间：BT.2020 说明是 HDR 视频  
+     Display: 带有 Transfer: pq、BT.2020 等字段说明成功开启HDR显示，⇢ 如果显示 Transfer: bt.709、srgb、bt.601 等字样，则说明 HDR 没有开启或者显示器不支持 HDR 或者系统设置里边 HDR 没有开启
+  4. 成功开启 HDR 显示后，可通过右键菜单 > 视频 > HDR > 切换HDR映射曲线调整亮度观感 或者 通过快捷键 `H` 切换
+
+     ![HDR](./images/HDR.jpg)
 
 ---
 
