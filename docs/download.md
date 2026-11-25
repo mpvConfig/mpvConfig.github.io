@@ -19,8 +19,9 @@
 
 ## MPV 插帧补帧功能插件 VapourSynth MVTools / OPEN-SVPFLOW
 
-| 插帧补帧插件（可选） |                                                                                                                      |
-| -------------------- | -------------------------------------------------------------------------------------------------------------------- |
-|                      | 压缩包内有详细使用教程（超简单）                                                                                     |
-| 夸克云盘             | [https://pan.quark.cn/s/a8d6e75e49c8](https://pan.quark.cn/s/a8d6e75e49c8)                                           |
-| 百度云盘             | [https://pan.baidu.com/s/1hYDIQ0rA2fOX6lebg3UfLg?pwd=4nuu](https://pan.baidu.com/s/1hYDIQ0rA2fOX6lebg3UfLg?pwd=4nuu) |
+| 插帧补帧插件（可选） |                                                                                                                              |
+| -------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+|                      | 压缩包内有详细使用教程（超简单）                                                                                             |
+| 夸克云盘             | [https://pan.quark.cn/s/a8d6e75e49c8](https://pan.quark.cn/s/a8d6e75e49c8)                                                   |
+| 百度云盘             | [https://pan.baidu.com/s/1hYDIQ0rA2fOX6lebg3UfLg?pwd=4nuu](https://pan.baidu.com/s/1hYDIQ0rA2fOX6lebg3UfLg?pwd=4nuu)         |
+| 迅雷云盘             | [https://pan.xunlei.com/s/VP7INcO-LK_XKYoDDCm3zMyNA1?pwd=t3fy](https://pan.xunlei.com/s/VP7INcO-LK_XKYoDDCm3zMyNA1?pwd=t3fy) |
