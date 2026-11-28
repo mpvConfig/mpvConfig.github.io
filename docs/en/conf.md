@@ -9,6 +9,8 @@ You can customize the appearance of the interface, including font sizes, colors,
 > It is recommended to use these settings alongside the [Custom Configuration Guide](./custom.md), as some settings may be overwritten when switching theme color schemes.
 >
 > To make changes, open the relevant configuration files with a text editor or another editor of your choice.
+>
+> - **Where is the mpv configuration file located (directory path)?** ⇢ [Link >>](./faq.md)
 
 - **uosc** — Theme customization guide: [uosc Options](https://github.com/tomasklaen/uosc#options)  
   File location: `script-opts/uosc.conf`
@@ -69,7 +71,7 @@ Prompt template example for asking AI:
 ## UI Language Settings
 
 - The prerequisite is that the language is already built in ⇢ [View already supported languages](https://github.com/akFace/mpv.config/tree/main/src) | [How to add a localized language?](https://github.com/akFace/mpv.config/issues/31)
-- File location: `portable_config/mpv.conf` (Windows)
+- File location: `~config/mpv.conf` (Windows)
 
 **Setup**
 

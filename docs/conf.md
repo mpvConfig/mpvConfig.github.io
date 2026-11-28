@@ -6,6 +6,8 @@
 >
 > 建议配合 ⇢ [自定义配置](./custom.md) 修改使用，因为切换主题颜色部分设置会被覆盖  
 > 要修改请使用文本编辑器/或其他编辑器打开编辑
+>
+> - **mpv 配置文件在什么地方（目录路径）？** ⇢ [查看](./faq.md)
 
 - **uosc** 主题自定义文档：[uosc](https://github.com/tomasklaen/uosc#options)  
   文件位置：`script-opts/uosc.conf`
@@ -62,7 +64,7 @@
 ## 界面语言设置
 
 - 前提是已经内置了该语言 ⇢ [查看已经支持的语言](https://github.com/akFace/mpv.config/tree/main/src) | [How to add a localized language?](https://github.com/akFace/mpv.config/issues/31)
-- 文件位置：`portable_config/mpv.conf`（windows）
+- 文件位置：`~config/mpv.conf`（windows）
 
 **设置步骤**
 

@@ -24,6 +24,9 @@
   Windows: C:/Users/%username%/AppData/Roaming/mpv/
   ```
 
+  Note: In this project document, `~config/xxx` all represent `configuration folder/xxx`
+
+- **Some configurations/settings are not effective?** [Link](./behavior.md)
 - **How do I know if an HDR video has HDR enabled?**
   1. In the Windows system settings, under the display settings, ensure that HDR is enabled.
   2. Open the video and press the `i` key to view video information. If there is an `HDR` label, it indicates that the video is in HDR format. If there is no `HDR` label, it means the video is in SDR format.
