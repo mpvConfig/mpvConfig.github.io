@@ -2,7 +2,7 @@
 
 ## 在线字幕
 
-若遇到无法加载的情况，请 `xxx/script-opts/` 目录下创建`sub_assrt.conf`文件，然后复制以下代码到文件中
+若遇到无法加载的情况，请 `~config/script-opts/` 目录下创建`sub_assrt.conf`文件，然后复制以下代码到文件中
 
 ```conf
 # API token, 可以在 https://assrt.net 上注册账号后在个人界面API密钥获取
@@ -22,10 +22,24 @@ use_https=no
   打开 `mpv.conf` 文件编辑
 
 ```conf
+# 自定义字幕字体文件，将字体文件(.ttf, .otf, .ttc, .woff, .woff2...)放置到配置文件夹目录下的fonts文件夹中，若没有则创建一个
+sub-fonts-dir=~~/fonts
+# 字体名称 (需要和字体文件中的字体名称一致)
+sub-font="custom-font-name"
+# 强制复写字幕样式
+sub-ass-override=force
 # 字体颜色
 sub-color="#dadee3"
 # 字体大小
 sub-font-size=36
+# 字体边框大小
+sub-border-size=2
+# 字体边框颜色
+sub-border-color="#000000"
+# 字体阴影大小（偏移量）
+sub-shadow-offset=1
+# 字体阴影颜色
+sub-shadow-color="#000000"
 ```
 
-- [mpv subtitles](https://mpv.io/manual/master/#subtitles)
+- 更多字幕设置请参考 ⇢ [mpv subtitles](https://mpv.io/manual/master/#subtitles)
