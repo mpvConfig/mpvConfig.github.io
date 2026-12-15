@@ -23,7 +23,7 @@
 - `←` — Seek backward
 - `<` — Previous frame
 - `>` — Next frame
-- `Mouse wheel button / Space` — Pause/play
+- `Mouse wheel button / Space` — Pause/play (Automatically plays the latest video from the `Recent Playlists` when the player is idle)
 - `Left mouse button` — Hold and drag in the middle of the video to move the window
 - `Ctrl + i` — View and configure all shortcuts (mpv.net only)
 

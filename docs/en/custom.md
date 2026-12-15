@@ -4,6 +4,7 @@
 >
 > - mpv manual：https://mpv.io/manual/master/
 > - How can I customize the configuration `mpv.conf`, keybindings menus `input.conf` and any `script-opts/xxx.conf` file so that they remain unaffected when overwriting files during a version update?
+> - **Where is the mpv configuration file located (directory path)?** ⇢ [Link >>](./faq.md)
 
 ## Customize the configuration (`mpv.conf` and Any `.conf` file)
 

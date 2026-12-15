@@ -4,6 +4,7 @@
 >
 > - mpv 官方手册：https://mpv.io/manual/master
 > - 如何自定义配置 `mpv.conf` 与快捷键/菜单 `input.conf` 、`script-opts/` 目录中的任意`.conf`文件，在更新版本时直接覆盖不受影响？
+> - **mpv 配置文件在什么地方（目录路径）？** ⇢ [查看](./faq.md)
 
 ## 自定义配置（`mpv.conf` 与 任意`.conf`文件）
 

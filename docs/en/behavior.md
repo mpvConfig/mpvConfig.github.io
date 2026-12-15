@@ -31,8 +31,12 @@ Default mpv startup:
 
 The configuration is in `script-opts/celebi.conf`. To save additional `mpv.conf` options, edit `celebi.conf` manually. Saved user settings are stored in `~config/celebi.txt`. To restore the defaults, delete `celebi.txt` and restart the player.
 
-- Note: Only [mpv configuration options](https://mpv.io/manual/master) are supported for automatic saving.
-- The modified data will overwrite the configuration in the `mpv.conf` file (see [#54](https://github.com/akFace/mpv.config/issues/54)), so if some configuration changes to `mpv.conf` do not take effect, you need to modify the `celebi.txt` file, or use the [custom configuration](./custom.md) function to set it
+> [!IMPORTANT]
+>
+> - Note: Only saving [mpv configuration setting options](https://mpv.io/manual/master) is supported
+> - The modified data will overwrite the configuration in the `mpv.conf` file (see [#54](https://github.com/akFace/mpv.config/issues/54)), so if some configuration changes to `mpv.conf` do not take effect, you only need to modify the `celebi.txt` file, or use the [custom configuration](./custom.md) function to set it
+> - Configure action priority:
+>   [Custom configuration](./custom.md) > `celebi.txt` > `mpv.conf`
 
 ```conf
 # ====== Loaded from user settings on the next startup ======

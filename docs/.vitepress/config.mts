@@ -89,7 +89,7 @@ export default defineConfig({
               { text: "插帧/补帧相关", link: "/Interpolation" },
               { text: "常见问题&推荐", link: "/faq" },
               { text: "预览截图", link: "/preview" },
-              { text: "下载方式", link: "/download" },
+              { text: "MPV下载方式", link: "/download" },
               { text: "如何更新到最新版", link: "/update" },
             ],
           },

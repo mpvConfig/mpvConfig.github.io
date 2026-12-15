@@ -31,8 +31,12 @@ mpv启动时默认：
 
 配置文件在`script-opts/celebi.conf`下，如需增加保存其他的`mpv.conf`配置设置项，请手动修改`celebi.conf`，保存的用户设置数据在`~config/celebi.txt` 要恢复默认状态，删除`celebi.txt`文件重启播放器即可
 
-- 注：仅支持保存 [mpv 配置设置选项](https://mpv.io/manual/master)
-- 修改的数据会覆盖掉 `mpv.conf`文件中的配置（详见 [#54](https://github.com/akFace/mpv.config/issues/54)），因此某些配置修改`mpv.conf`不生效的情况下只需要修改`celebi.txt`文件，或者使用 [自定义配置](./custom.md) 功能进行设置
+> [!IMPORTANT]
+>
+> - 注：仅支持保存 [mpv 配置设置选项](https://mpv.io/manual/master)
+> - 修改的数据会覆盖掉 `mpv.conf`文件中的配置（详见 [#54](https://github.com/akFace/mpv.config/issues/54)），因此某些配置修改`mpv.conf`不生效的情况下只需要修改`celebi.txt`文件，或者使用 [自定义配置](./custom.md) 功能进行设置
+> - 配置作用优先级别：
+>   [自定义配置](./custom.md) > `celebi.txt` > `mpv.conf`
 
 ```conf
 # ======用户设置自动保存的配置属性======
