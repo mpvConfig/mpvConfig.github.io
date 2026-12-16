@@ -17,8 +17,8 @@
 ### 2. 安装播放器
 
 - **Windows：**
+  - [每日构建版本-适配图标（推荐）](https://github.com/mpvConfig/build-mpv/releases/latest)
   - [官方构建版本（推荐）](https://github.com/mpv-player/mpv/releases)
-  - [每日构建版本（推荐）](https://github.com/zhongfly/mpv-winbuild/releases)
   - [shinchiro 版本](https://github.com/shinchiro/mpv-winbuild-cmake/releases)
   - [mpv.net 版本](https://github.com/mpvnet-player/mpv.net/releases)
 - **macOS、Linux：** [mpv 官网下载](https://mpv.io/installation/)
