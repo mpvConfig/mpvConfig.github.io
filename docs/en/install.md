@@ -17,9 +17,8 @@ Each theme archive contains a complete, fully functional configuration. Simply d
 ### 2. Install the Player
 
 - **Windows:**
-  - [Daily Build Releases - Icon-Adapted (Recommended)](https://github.com/mpvConfig/build-mpv/releases/latest)
+  - [Daily Build Releases - Icon-Adapted (Recommended)](https://github.com/mpvconfig/mpv-build/releases/latest)
   - [Official Builds (Recommended)](https://github.com/mpv-player/mpv/releases)
-  - [Daily Builds (Recommended)](https://github.com/zhongfly/mpv-winbuild/releases)
   - [shinchiro Builds](https://github.com/shinchiro/mpv-winbuild-cmake/releases)
   - [mpv.net Builds](https://github.com/mpvnet-player/mpv.net/releases)
 - **macOS, Linux:** [Download from the official mpv website](https://mpv.io/installation/)

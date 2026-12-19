@@ -50,9 +50,10 @@ const copy = {
     s1Title: "现代化主题",
     s1Desc: "无边框设计、进度条缩略图、实时主题配色切换。",
     s2Title: "便捷控制",
-    s2Desc: "一致的右键菜单，均衡器、字幕、滤镜与播放选项集中管理。",
-    s3Title: "原生、跨平台",
-    s3Desc: "配置与播放器分离，可独立更新 mpv；支持 Windows、macOS 与 Linux。",
+    s2Desc: "一致的右键菜单，均衡器、字幕、弹幕、滤镜与播放选项集中管理。",
+    s3Title: "原生、跨平台、自定义",
+    s3Desc:
+      "配置与播放器分离，可独立更新 mpv；支持 Windows、macOS 与 Linux。支持完全自定义界面。",
     installTitle: "几步开始使用",
     installDesc: "从 Releases 下载所需主题配置包。请先安装 mpv 播放器。",
     step1Title: "01 — 安装 mpv",

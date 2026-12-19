@@ -30,4 +30,3 @@ Press `n` to cycle through the frame interpolation modes. Interpolation is disab
 
 - [https://github.com/hzwer/Practical-RIFE](https://github.com/hzwer/Practical-RIFE)
 - [https://github.com/AmusementClub/vs-mlrt](https://github.com/AmusementClub/vs-mlrt)
-- [https://github.com/askasys-code/mpv-rtx](https://github.com/askasys-code/mpv-rtx)
