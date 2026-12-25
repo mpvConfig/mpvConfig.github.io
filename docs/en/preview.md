@@ -15,4 +15,4 @@
 
 ### Audio Visualizer
 
-## ![Audio Visualizer](https://github.com/akFace/mpv.config/raw/main/docs/images/visualizer.gif)
+![Audio Visualizer](https://github.com/akFace/mpv.config/raw/main/docs/images/visualizer.gif)

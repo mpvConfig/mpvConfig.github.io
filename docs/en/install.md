@@ -49,6 +49,13 @@ Linux:   ~/.config/mpv/
 Windows: C:/Users/%username%/AppData/Roaming/mpv/
 ```
 
+### 4. Set as default player (optional)
+
+> Purpose: After associating file format types, double-clicking a video file will allow you to open it directly using the mpv player.
+
+- Double-click `mpv-register.bat` in the root directory (the same directory as `mpv.exe`) to run it.
+  Then go to Windows settings, select **mpv** as the default media player.
+
 > [!IMPORTANT]
 >
 > - The procedure is the same for macOS and Linux users: simply place the extracted files into the **_configuration folder_** and restart the player.

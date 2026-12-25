@@ -50,6 +50,14 @@ Linux:   ~/.config/mpv/
 Windows: C:/Users/%username%/AppData/Roaming/mpv/
 ```
 
+### 4. 设置 mpv 为默认播放器（可选）
+
+> 目的：关联文件格式类型后，双击视频文件即可直接使用 mpv 播放器打开。
+
+- 在根目录中(`mpv.exe` 同目录)下双击运行 `mpv-register.bat`，再去 Windows 设置默认应用，选择 **mpv** 作为默认播放器即可
+- 或者：
+  - 右键视频文件 > 打开方式 > 选择其他应用 > 更多应用 > 在此电脑上查找其他应用 > 选择 mpv.exe > 勾选“始终使用此应用打开 .xxx 文件” > 确定
+
 > [!IMPORTANT]
 >
 > - macOS、Linux 用户操作方式类似，将解压出的全部配置文件放置到 **_配置文件夹_** 重启播放器即可
