@@ -2,7 +2,7 @@
 
 - 查看是否为最新版本，播放器内：右键 > 工具 > 检查更新
 - 播放器更新：直接下载最新版 [mpv 播放器](https://mpv.io/installation/) 安装即可
-- 配置主题皮肤更新：直接下载最新版[🎯 点击下载](https://github.com/akFace/mpv.config/releases) 解压覆盖到配置文件夹即可
+- 配置主题皮肤更新：直接下载最新版[🎯 点击下载](https://github.com/akFace/mpv.config/releases/latest) 解压覆盖到配置文件夹即可
 
 ```
 配置文件夹路径，一般的目录结构如下:

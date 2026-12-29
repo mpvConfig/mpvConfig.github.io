@@ -55,7 +55,7 @@ export default defineConfig({
   locales: {
     root: {
       label: "简体中文",
-      lang: "zh-Hans",
+      lang: "zh-CN",
       dir: "ltr",
       themeConfig: {
         nav: [
@@ -74,6 +74,7 @@ export default defineConfig({
               },
             ],
           },
+          { text: "更新日志", link: "/releases" },
         ],
         sidebar: [
           {
@@ -116,6 +117,7 @@ export default defineConfig({
               },
             ],
           },
+          { text: "Changelog", link: "/en/releases" },
         ],
         sidebar: [
           {

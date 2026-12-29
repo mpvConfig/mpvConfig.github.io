@@ -8,6 +8,10 @@
     "docs:preview": "vitepress preview docs"
   },
   "devDependencies": {
+    "@types/markdown-it": "^14.2.0",
     "vitepress": "^2.0.0-alpha.20"
+  },
+  "dependencies": {
+    "markdown-it": "^15.2.2"
   }
 }
