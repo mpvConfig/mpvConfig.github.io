@@ -20,11 +20,13 @@ function updateGiscus() {
     "iframe.giscus-frame",
   );
 
+  const term = route.path.replace(/^\/en(?=\/|$)/, "") || "/";
+
   iframe?.contentWindow?.postMessage(
     {
       giscus: {
         setConfig: {
-          term: route.path,
+          term: term,
           lang: lang.value || "en",
         },
       },
@@ -44,7 +46,11 @@ onMounted(() => {
   script.setAttribute("data-repo-id", repoId);
   script.setAttribute("data-category", category);
   script.setAttribute("data-category-id", categoryId);
-  script.setAttribute("data-mapping", "pathname");
+  script.setAttribute("data-mapping", "specific");
+  script.setAttribute(
+    "data-term",
+    route.path.replace(/^\/en(?=\/|$)/, "") || "/",
+  );
   script.setAttribute("data-strict", "1");
   script.setAttribute("data-reactions-enabled", "1");
   script.setAttribute("data-emit-metadata", "0");
