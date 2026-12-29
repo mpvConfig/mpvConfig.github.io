@@ -1,41 +1,39 @@
 <script setup lang="ts">
-import { onMounted, onBeforeUnmount, watch, computed } from "vue";
+import { onMounted, onBeforeUnmount, watch, computed, nextTick } from "vue";
 import { useData, useRoute } from "vitepress";
 
 const route = useRoute();
 const { lang } = useData();
+
 const repo = "mpvconfig/mpvconfig.github.io";
 const repoId = "R_kgDOVMlZDA";
 const category = "Announcements";
 const categoryId = "DIC_kwDOVMlZDM4DOpzw";
-// 隐藏评论组件的条件
-const hide = computed(() => {
-  const path = route.path.replace(/\/+$/, "");
-  return path === "/docs" || path === "/docs/en";
-});
+
 let script: HTMLScriptElement | null = null;
 
-function updateGiscus() {
-  const iframe = document.querySelector<HTMLIFrameElement>(
-    "iframe.giscus-frame",
-  );
+// 统一中英文页面的讨论标识
+function getGiscusTerm(path: string) {
+  let normalized = path.replace(/^\/docs(?=\/|$)/, "");
+  normalized = normalized.replace(/^\/en(?=\/|$)/, "");
+  normalized = normalized.replace(/\/+$/, "") || "/";
 
-  const term = route.path.replace(/^\/en(?=\/|$)/, "") || "/";
-
-  iframe?.contentWindow?.postMessage(
-    {
-      giscus: {
-        setConfig: {
-          term: term,
-          lang: lang.value || "en",
-        },
-      },
-    },
-    "https://giscus.app",
-  );
+  return normalized;
 }
 
-onMounted(() => {
+// 首页不显示评论
+const hide = computed(() => {
+  return getGiscusTerm(route.path) === "/";
+});
+
+// 初始化 Giscus
+function initGiscus() {
+  const container = document.getElementById("giscus-container");
+
+  if (!container || hide.value) return;
+
+  // 清除之前的 script 和 iframe
+  container.replaceChildren();
   script = document.createElement("script");
 
   script.src = "https://giscus.app/client.js";
@@ -46,11 +44,10 @@ onMounted(() => {
   script.setAttribute("data-repo-id", repoId);
   script.setAttribute("data-category", category);
   script.setAttribute("data-category-id", categoryId);
+
   script.setAttribute("data-mapping", "specific");
-  script.setAttribute(
-    "data-term",
-    route.path.replace(/^\/en(?=\/|$)/, "") || "/",
-  );
+  script.setAttribute("data-term", getGiscusTerm(route.path));
+
   script.setAttribute("data-strict", "1");
   script.setAttribute("data-reactions-enabled", "1");
   script.setAttribute("data-emit-metadata", "0");
@@ -59,14 +56,22 @@ onMounted(() => {
   script.setAttribute("data-lang", lang.value || "en");
   script.setAttribute("data-loading", "lazy");
 
-  document.getElementById("giscus-container")?.appendChild(script);
+  container.appendChild(script);
+}
+
+// 首次加载
+onMounted(() => {
+  initGiscus();
 });
 
+// 路由或语言变化时，重新初始化 Giscus
 watch(
-  () => route.path,
-  () => {
-    updateGiscus();
+  () => [route.path, lang.value],
+  async () => {
+    await nextTick();
+    initGiscus();
   },
+  { flush: "post" },
 );
 
 onBeforeUnmount(() => {
