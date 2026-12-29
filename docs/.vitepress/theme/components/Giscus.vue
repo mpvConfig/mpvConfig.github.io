@@ -3,7 +3,7 @@ import { onMounted, onBeforeUnmount, watch, computed, nextTick } from "vue";
 import { useData, useRoute } from "vitepress";
 
 const route = useRoute();
-const { lang } = useData();
+const { lang, isDark } = useData();
 
 const repo = "mpvconfig/mpvconfig.github.io";
 const repoId = "R_kgDOVMlZDA";
@@ -52,7 +52,7 @@ function initGiscus() {
   script.setAttribute("data-reactions-enabled", "1");
   script.setAttribute("data-emit-metadata", "0");
   script.setAttribute("data-input-position", "top");
-  script.setAttribute("data-theme", "preferred_color_scheme");
+  script.setAttribute("data-theme", isDark.value ? "dark" : "light");
   script.setAttribute("data-lang", lang.value || "en");
   script.setAttribute("data-loading", "lazy");
 
@@ -73,6 +73,23 @@ watch(
   },
   { flush: "post" },
 );
+
+watch(isDark, (dark) => {
+  const iframe = document.querySelector<HTMLIFrameElement>(
+    "iframe.giscus-frame",
+  );
+
+  iframe?.contentWindow?.postMessage(
+    {
+      giscus: {
+        setConfig: {
+          theme: dark ? "dark" : "light",
+        },
+      },
+    },
+    "https://giscus.app",
+  );
+});
 
 onBeforeUnmount(() => {
   script?.remove();
